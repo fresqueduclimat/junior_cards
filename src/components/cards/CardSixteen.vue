@@ -1,14 +1,14 @@
 <template>
     <CardBase :title="$t('V2C16L0')" :content="$t('V2C16L1')" :card-number="16" :card-number-front="9" :background-front-image="'C16.png'" :background-back-image="'C16-back.png'">
         <template v-slot:back-content>
-            <div id="card16-back-label1" class="label set-two">
-                <p id="card16-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "2"}}</p>
+            <div id="card16-back-label1" class="label set-three">
+                <p id="card16-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "3"}}</p>
             </div>
-            <div class="horizontal-center vertical-center label back-set-container-two">
+            <div class="horizontal-center vertical-center label back-set-container-three">
 
                 <p class="label font-medium card-number black">16</p>
             </div>
-            <div class="label logo-icon-container-two">
+            <div class="label logo-icon-container-three">
                 <div class="logo-icon"></div>
             </div>
         </template>
@@ -33,10 +33,11 @@ export default {
 <style>
 .position-back-card16 {
     /* border: solid red 0.5px; */
-    top: calc(155px * var(--scale-factor-height));
-    left: calc(93px * var(--scale-factor-width));
+    top: calc(48px * var(--scale-factor-height));
+    left: calc(42px * var(--scale-factor-width));
     width: calc(400px * var(--scale-factor-width));
-    height: calc(90px * var(--scale-factor-height));
+    height: calc(125px * var(--scale-factor-height));
+
     text-align: center;
 }
 </style>

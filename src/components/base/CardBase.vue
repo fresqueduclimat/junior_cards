@@ -166,7 +166,8 @@ export default {
 }
 
 .url {
-    font-size: calc(11px * var(--scale-factor));
+    font-size: calc(14px * var(--scale-factor));
+    color : white;
 }
 
 .back-set-container-one {
@@ -188,7 +189,7 @@ export default {
 .back-set-container-three {
     /* border: solid red; */
     top: calc(332px * var(--scale-factor-height));
-    left: calc(150px * var(--scale-factor-width));
+    left: calc(205px * var(--scale-factor-width));
     width: calc(24px * var(--scale-factor-width));
     height: calc(22px * var(--scale-factor-height));
 }
@@ -261,7 +262,7 @@ export default {
 
 .logo-icon-container-three {
     top: calc(326px * var(--scale-factor));
-    left: calc(137px * var(--scale-factor));
+    left: calc(192px * var(--scale-factor));
     width: calc(54px * var(--scale-factor));
     height: calc(54px * var(--scale-factor));
     /* border : solid red 0.5px * var(--scale-factor)); */
@@ -315,7 +316,7 @@ export default {
 
 .set-three {
     top: calc(354px * var(--scale-factor-height));
-    left: calc(137px * var(--scale-factor-width));
+    left: calc(192px * var(--scale-factor-width));
     width: calc(54px * var(--scale-factor-width));
     height: calc(60px * var(--scale-factor-height));
     padding-top: 1px;

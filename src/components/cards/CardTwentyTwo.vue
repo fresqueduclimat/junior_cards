@@ -1,14 +1,14 @@
 <template>
     <CardBase :title="$t('V2C22L0')" :content="$t('V2C22L1')" :card-number="22" :card-number-front="23" :background-front-image="'C22.png'" :background-back-image="'C22-back.png'">
         <template v-slot:back-content>
-            <div id="card22-back-label1" class="label set-four">
-                <p id="card22-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "4"}}</p>
+            <div id="card22-back-label1" class="label set-three">
+                <p id="card22-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "3"}}</p>
             </div>
-            <div class="horizontal-center vertical-center label back-set-container-four">
+            <div class="horizontal-center vertical-center label back-set-container-three">
 
                 <p class="label font-medium card-number black">22</p>
             </div>
-            <div class="label logo-icon-container-four">
+            <div class="label logo-icon-container-three">
                 <div class="logo-icon"></div>
             </div>
         </template>

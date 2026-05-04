@@ -1,22 +1,6 @@
 <template>
     <CardBase :title="$t('V2C10L0')" :content="$t('V2C10L1')" :card-number="10" :card-number-front="7" :background-front-image="'C10.png'" :background-back-image="'C10-back.png'">
         <div id="card10-label1" class="horizontal-center label black card10-label1-position">
-        <p id="card10-text1" class="font-small">{{ $t('V2C10L3') }}</p>
-        </div>
-        <div id="card10-label2" class="horizontal-center label black card10-label2-position">
-            <p id="card10-text2" class="font-small">{{ $t('V2C10L4') }}</p>
-        </div>
-        <div id="card10-label3" class="horizontal-center label white card10-label3-position">
-            <p id="card10-text3" class="font-small">{{ $t('V2C10L5') }}</p>
-        </div>
-        <div id="card10-label4" class="horizontal-center label white card10-label4-position">
-            <p id="card10-text4" class="font-small">{{ $t('V2C10L6') }}</p>
-        </div>
-        <div id="card10-label5" class="horizontal-center label white card10-label5-position">
-            <p id="card10-text5" class="font-small">{{ $t('V2C10L7') }}</p>
-        </div>
-        <div id="card10-label6" class="horizontal-center label white card10-label6-position">
-            <p id="card10-text6" class="font-small">{{ $t('V2C10L8') }}</p>
         </div>
         <template v-slot:back-content>
             <div id="card10-back-label1" class="label set-one">
@@ -51,112 +35,12 @@ export default {
 
 <style>
 
-.card10-label1-position {
-    top: calc(320px * var(--scale-factor));
-    left: calc(110px * var(--scale-factor));
-    width: calc(80px * var(--scale-factor));
-    height: calc(30px * var(--scale-factor));
-    justify-content: center;
-    font-size: 13px;
-    /* border: solid red; */
-}
-
-.card10-label1-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    color : #4dadd9;
-}
-
-.card10-label2-position {
-    top: calc(255px * var(--scale-factor));
-    left: calc(80px * var(--scale-factor));
-    width: calc(80px * var(--scale-factor));
-    height: calc(30px * var(--scale-factor));
-    justify-content: center;
-    font-size: 13px;
-    /* border: solid red; */
-}
-
-.card10-label2-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    color: #f6c206;
-    /* border: solid red; */
-}
-
-.card10-label3-position {
-    top: calc(260px * var(--scale-factor));
-    left: calc(280px * var(--scale-factor));
-    width: calc(80px * var(--scale-factor));
-    height: calc(30px * var(--scale-factor));
-    justify-content: center;
-    font-size: 13px;
-    /* border: solid red; */
-}
-
-.card10-label3-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    /* border: solid red; */
-    color: #f6c206;
-}
-
-.card10-label4-position {
-    top: calc(135px * var(--scale-factor));
-    left: calc(168px * var(--scale-factor));
-    width: calc(90px * var(--scale-factor));
-    height: calc(35px * var(--scale-factor));
-    justify-content: left;
-    font-size: 13px;
-    /* border: solid red; */
-}
-
-.card10-label4-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    /* border: solid red; */
-    color: #f6c206;
-}
-
-.card10-label5-position {
-    top: calc(140px * var(--scale-factor));
-    left: calc(315px * var(--scale-factor));
-    width: calc(59px * var(--scale-factor));
-    height: calc(35px * var(--scale-factor));
-    justify-content: center;
-    font-size: 13px;
-    /* border: solid red 0.5px; */
-}
-
-.card10-label5-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    color: #c11b2c;
-}
-
-.card10-label6-position {
-    top: calc(73px * var(--scale-factor));
-    left: calc(269px * var(--scale-factor));
-    width: calc(76px * var(--scale-factor));
-    height: calc(47px * var(--scale-factor));
-    justify-content: left;
-    /* border: solid red; */
-    font-size: 13px;
-}
-
-.card10-label6-position p {
-    font-weight: 600;
-    font-family: "Urbanist", sans-serif;
-    color: #c11b2c;
-    /* border: solid red; */
-}
-
 .position-back-card10 {
     /* border: solid red 0.5px; */
-    top: calc(155px * var(--scale-factor-height));
-    left: calc(93px * var(--scale-factor-width));
-    width: calc(400px * var(--scale-factor-width));
-    height: calc(90px * var(--scale-factor-height));
+    top: calc(36px * var(--scale-factor-height));
+    left: calc(75px * var(--scale-factor-width));
+    width: calc(449px * var(--scale-factor-width));
+    height: calc(105px * var(--scale-factor-height));
     text-align: center;
 }
 

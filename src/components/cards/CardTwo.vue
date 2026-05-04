@@ -4,11 +4,11 @@
             <div id="card2-back-label1" class="label black set-one">
                 <p id="card2-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "1"}}</p>
             </div>
-            <div class="horizontal-center vertical-center label back-set-container-two">
+            <div class="horizontal-center vertical-center label back-set-container-one">
 
-                <p class="label font-medium card-number black">{{ cardNumber }}</p>
+                <p class="label font-medium card-number black">2</p>
             </div>
-            <div class="label logo-icon-container-two">
+            <div class="label logo-icon-container-one">
                 <div class="logo-icon"></div>
             </div>
         </template>
