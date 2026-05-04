@@ -2,13 +2,13 @@
     <section data-background-size="cover">
         <div class="container">
             <div id="card29-label0" v-text-align class="label card29-label0-position" >
-                <p id="card29-text0">{{ $t('V3C29L0') }}</p>
+                <p id="card29-text0">{{ $t('V2C29L0') }}</p>
             </div>
             <div class="label logo-container-back">
                 <div class="logo"></div>
             </div>
             <div class="label outline-container-back">
-                <div class="outline">{{ $t('V3C0L5') }}</div>
+                <div class="outline">{{ $t('V2C0L5') }}</div>
             </div>
             <div class="label qr-code-siteweb-container">
                 <div class="qr-code-siteweb"></div>
@@ -17,7 +17,7 @@
                 <div class="cc"></div>
             </div>
             <div class="label black front-card-label2-position">
-                <p>{{ "Climate Fresk - " + $t('V3C0L1') + " - " + $t('V3C0L2') + " - " + $t('V3C0L4') + " - 16/04/2026"}}</p>
+                <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 16/04/2026"}}</p>
             </div>
 
             <div class="label frame-container">

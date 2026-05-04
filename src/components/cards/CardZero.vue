@@ -5,10 +5,10 @@
                 <div class="frame"></div>
             </div>
             <div id="card0-label0" class="label title card0-label0-position">
-                <h1 id="card0-text0">{{ $t('V3C0L6') }}</h1>
+                <h1 id="card0-text0">{{ $t('V2C0L6') }}</h1>
             </div>
             <div id="card0-label1" v-text-align class="label black card0-label1-position">
-                <p id="card0-text1">{{$t('V3C0L7')}}</p>
+                <p id="card0-text1">{{$t('V2C0L7')}}</p>
             </div>
         </div>
     </section>

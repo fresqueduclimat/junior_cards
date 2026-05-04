@@ -1,11 +1,10 @@
 <template>
-    <CardBase :title="$t('V3C5L0')" :content="$t('V3C5L1')" :card-number="5" :card-number-front="5" :background-front-image="`C5.${imageType}`">
+    <CardBase :title="$t('V2C5L0')" :content="$t('V2C5L1')" :card-number="5" :background-front-image="'C5.png'" :background-back-image="'C5-back.png'">
         <template v-slot:back-content>
             <div id="card5-back-label1" class="label set-one">
-                <p id="card5-back-text1" class="font-medium">{{ $t('V3C0L0') + ' ' + "1"}}</p>
+                <p id="card5-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "1"}}</p>
             </div>
             <div class="horizontal-center vertical-center label back-set-container-one">
-
                 <p class="label font-medium card-number black">5</p>
             </div>
             <div class="label logo-icon-container-one">
@@ -178,6 +177,15 @@ export default {
   background-color: #003466;
   border-radius: 50%;
   display: inline-block;
+}
+
+.position-back-card5 {
+    /* border: solid red 0.5px; */
+    top: calc(101px * var(--scale-factor-height));
+    left: calc(165px * var(--scale-factor-width));
+    width: calc(256px * var(--scale-factor-width));
+    height: calc(211px * var(--scale-factor-height));
+    text-align: center;
 }
 
 

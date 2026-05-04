@@ -2,7 +2,7 @@
     <section data-background-size="cover">
         <div class="container">
             <div id="card28-label0" class="label card28-label0-position">
-                <h1 id="card28-text0">{{ $t('V3C28L0') }}</h1>
+                <h1 id="card28-text0">{{ $t('V2C28L0') }}</h1>
             </div>
             <div class="label qr-code-key-container">
                 <div class="qr-code-key"></div>

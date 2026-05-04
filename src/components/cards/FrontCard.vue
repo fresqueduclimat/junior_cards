@@ -2,19 +2,19 @@
     <section data-background-size="cover">
         <div class="container">
             <div class="label black front-card-label0-position">
-                <p>{{ $t('V3C0L1') }}</p>
+                <p>{{ $t('V2C0L1') }}</p>
             </div>
             <div class="label black front-card-label1-position">
-                <p>{{ $t('V3C0L2') }}</p>
+                <p>{{ $t('V2C0L2') }}</p>
             </div>
             <div class="label black front-card-label2-position">
-               <p>{{ "Climate Fresk - " + $t('V3C0L1') + " - " + $t('V3C0L2') + " - " + $t('V3C0L4') + " - 16/04/2026"}}</p>
+               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 16/04/2026"}}</p>
             </div>
             <div class="label logo-container-front">
                 <div class="logo"></div>
             </div>
             <div class="label outline-container">
-                <div class="outline">{{ $t('V3C0L5') }}</div>
+                <div class="outline">{{ $t('V2C0L5') }}</div>
             </div>
             <div class="label frame-container">
                 <div class="frame"></div>
@@ -122,8 +122,8 @@ export default {
     box-sizing: border-box;
     border-top: calc(31px * var(--scale-factor)) solid #00acb3;
     border-left: calc(31px * var(--scale-factor)) solid #00acb3;
-    border-bottom: calc(31px * var(--scale-factor)) solid #ffc629;
-    border-right: calc(31px * var(--scale-factor)) solid #ffc629;
+    border-bottom: calc(31px * var(--scale-factor)) solid #4754ae;
+    border-right: calc(31px * var(--scale-factor)) solid #4754ae;
 }
 
 section hr.label {

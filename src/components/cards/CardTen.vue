@@ -1,30 +1,30 @@
 <template>
-    <CardBase :title="$t('V3C10L0')" :content="$t('V3C10L1')" :card-number="10" :card-number-front="7" :background-front-image="`C10.${imageType}`">
+    <CardBase :title="$t('V2C10L0')" :content="$t('V2C10L1')" :card-number="10" :card-number-front="7" :background-front-image="'C10.png'" :background-back-image="'C10-back.png'">
         <div id="card10-label1" class="horizontal-center label black card10-label1-position">
-        <p id="card10-text1" class="font-small">{{ $t('V3C10L3') }}</p>
+        <p id="card10-text1" class="font-small">{{ $t('V2C10L3') }}</p>
         </div>
         <div id="card10-label2" class="horizontal-center label black card10-label2-position">
-            <p id="card10-text2" class="font-small">{{ $t('V3C10L4') }}</p>
+            <p id="card10-text2" class="font-small">{{ $t('V2C10L4') }}</p>
         </div>
         <div id="card10-label3" class="horizontal-center label white card10-label3-position">
-            <p id="card10-text3" class="font-small">{{ $t('V3C10L5') }}</p>
+            <p id="card10-text3" class="font-small">{{ $t('V2C10L5') }}</p>
         </div>
         <div id="card10-label4" class="horizontal-center label white card10-label4-position">
-            <p id="card10-text4" class="font-small">{{ $t('V3C10L6') }}</p>
+            <p id="card10-text4" class="font-small">{{ $t('V2C10L6') }}</p>
         </div>
         <div id="card10-label5" class="horizontal-center label white card10-label5-position">
-            <p id="card10-text5" class="font-small">{{ $t('V3C10L7') }}</p>
+            <p id="card10-text5" class="font-small">{{ $t('V2C10L7') }}</p>
         </div>
         <div id="card10-label6" class="horizontal-center label white card10-label6-position">
-            <p id="card10-text6" class="font-small">{{ $t('V3C10L8') }}</p>
+            <p id="card10-text6" class="font-small">{{ $t('V2C10L8') }}</p>
         </div>
         <template v-slot:back-content>
             <div id="card10-back-label1" class="label set-one">
-                <p id="card10-back-text1" class="font-medium">{{ $t('V3C0L0') + ' ' + "1"}}</p>
+                <p id="card10-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "1"}}</p>
             </div>
             <div class="horizontal-center vertical-center label back-set-container-one">
 
-                <p class="label font-medium card-number black">7</p>
+                <p class="label font-medium card-number black">10</p>
             </div>
             <div class="label logo-icon-container-one">
                 <div class="logo-icon"></div>
@@ -149,6 +149,15 @@ export default {
     font-family: "Urbanist", sans-serif;
     color: #c11b2c;
     /* border: solid red; */
+}
+
+.position-back-card10 {
+    /* border: solid red 0.5px; */
+    top: calc(155px * var(--scale-factor-height));
+    left: calc(93px * var(--scale-factor-width));
+    width: calc(400px * var(--scale-factor-width));
+    height: calc(90px * var(--scale-factor-height));
+    text-align: center;
 }
 
 </style>

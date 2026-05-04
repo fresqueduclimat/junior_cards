@@ -4,33 +4,33 @@
     <div class="slides">
       <FrontCard />
       <CardZero />
-      <CardSix />
-      <CardTwelve />
-      <CardFour />
-      <CardFourteen />
-      <CardFive />
       <CardOne />
-      <CardTen />
-      <CardThree />
-      <CardSixteen />
-      <CardSeven />
       <CardTwo />
+      <CardThree />
+      <CardFour />
+      <CardFive />
+      <CardSix />
+      <CardSeven />
       <CardHeight />
-      <CardEleven />
       <CardNine /> 
-      <CardSeventeen />
-      <CardNineteen />
-      <CardTwentyOne />
+      <CardTen />
+      <CardEleven />
+      <CardTwelve />
       <CardThirteen />
+      <CardFourteen />
       <CardFifteen />
-      <CardTwentySeven />
-      <CardTwenty />
+      <CardSixteen />
+      <CardSeventeen />
       <CardEighteen />
+      <CardNineteen />
+      <CardTwenty />
+      <CardTwentyOne />
       <CardTwentyTwo />
-      <CardTwentySix />
-      <CardTwentyFive />
-      <CardTwentyThree /> 
+      <CardTwentyThree />
       <CardTwentyFour />
+      <CardTwentyFive /> 
+      <CardTwentySix />
+      <CardTwentySeven />
       <CardTwentyEight />
       <CardTwentyNine />
     </div>
@@ -64,14 +64,6 @@ import CardEighteen from "@/components/cards/CardEighteen.vue";
 import CardNineteen from "@/components/cards/CardNineteen.vue";
 import CardTwenty from "@/components/cards/CardTwenty.vue";
 import CardTwentyOne from "@/components/cards/CardTwentyOne.vue";
-import CardTwentyTwo from "@/components/cards/CardTwentyTwo.vue";
-import CardTwentyThree from "@/components/cards/CardTwentyThree.vue";
-import CardTwentyFour from "@/components/cards/CardTwentyFour.vue";
-import CardTwentyFive from "@/components/cards/CardTwentyFive.vue";
-import CardTwentySix from "@/components/cards/CardTwentySix.vue";
-import CardTwentySeven from "@/components/cards/CardTwentySeven.vue";
-import CardTwentyEight from "@/components/cards/CardTwentyEight.vue";
-import CardTwentyNine from "@/components/cards/CardTwentyNine.vue";
 import FrontCard from "@/components/cards/FrontCard.vue";
 
 export default {
@@ -99,15 +91,7 @@ export default {
     CardEighteen,
     CardNineteen,
     CardTwenty,
-    CardTwentyOne,
-    CardTwentyTwo,
-    CardTwentyThree,
-    CardTwentyFour,
-    CardTwentyFive,
-    CardTwentySix,
-    CardTwentySeven,
-    CardTwentyEight,
-    CardTwentyNine
+    CardTwentyOne
   },
   mounted() {
     Reveal.initialize({
@@ -128,7 +112,7 @@ export default {
   },
   methods: {
     adjustFontSize() {
-      const labels_max = [2, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 0, 5, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 1, 1]
+      const labels_max = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
       const labels = [];
       for (let card_id = 0; card_id <= labels_max.length - 1; card_id++) {
         let titleValue = {
@@ -147,11 +131,6 @@ export default {
             text: "card" + card_id + "-back-text1",
           }
           labels.push(contentSetValue);
-          let titleBackValue = {
-            container: "card" + card_id + "-titleback-label0",
-            text: "card" + card_id + "-titleback-text0",
-          }
-          labels.push(titleBackValue);
         }
         for (let label_id = 1; label_id < labels_max[card_id]; label_id++) {
           let labelValues = {
@@ -167,6 +146,7 @@ export default {
       labels.forEach(function (label) {
         const div = document.getElementById(label.container);
         const string = document.getElementById(label.text);
+        if (!div || !string) return;
         const divWidth = div.offsetWidth;
         const divHeight = div.offsetHeight;
         // console.log(string)
