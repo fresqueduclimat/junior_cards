@@ -315,14 +315,14 @@ export default {
         }
         // PL-PL
         if (currentLocale === 'pl') { 
-            const logoElements = el.querySelectorAll('.local-logo');
+            const logoElements = el.querySelectorAll('.logo-black');
             logoElements.forEach(logo => {
                 logo.style.backgroundImage = `url(${require('@/assets/logo-pl.png')})`;
             });
             //front page
             const logoContainerElements = el.querySelectorAll('.logo-container-front');
             logoContainerElements.forEach(logo => {
-                logo.style.top = `${146.6 * scaleFactor}px`;
+                logo.style.top = `${259 * scaleFactor}px`;
                 logo.style.left = `${62 * scaleFactor}px`;
                 logo.style.width = `${470 * scaleFactor}px`;
                 logo.style.height = `${141 * scaleFactor}px`;

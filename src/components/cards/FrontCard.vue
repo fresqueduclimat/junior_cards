@@ -8,7 +8,7 @@
                 <p>{{ $t('V2C0L2') }}</p>
             </div>
             <div class="label black front-card-label2-position">
-               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 16/04/2026"}}</p>
+               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 16/06/2026"}}</p>
             </div>
             <div class="label logo-container-front">
                 <div class="logo-black"></div>
@@ -115,9 +115,10 @@ export default {
 .outline-container {
     background-color: white;
     top: calc(281px * var(--scale-factor));
-    left: calc(171px * var(--scale-factor));
+    left: calc(205px * var(--scale-factor));
     width: calc(354px * var(--scale-factor));
     font-size: calc(20px * var(--scale-factor));
+    text-align: left;
 }
 
 .frame-container {

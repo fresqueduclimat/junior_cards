@@ -112,7 +112,7 @@ export default {
   },
   methods: {
     adjustFontSize() {
-      const labels_max = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      const labels_max = [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
       const labels = [];
       for (let card_id = 0; card_id <= labels_max.length - 1; card_id++) {
         let titleValue = {
@@ -141,7 +141,7 @@ export default {
         }
       }
 
-      // console.log(labels);
+      console.log(labels);
 
       labels.forEach(function (label) {
         const div = document.getElementById(label.container);
