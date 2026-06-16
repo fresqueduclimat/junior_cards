@@ -33,8 +33,8 @@ export default {
 <style>
 .position-back-card11 {
     /* border: solid red 0.5px; */
-    top: calc(101px * var(--scale-factor-height));
-    left: calc(165px * var(--scale-factor-width));
+    top: calc(97px * var(--scale-factor-height));
+    left: calc(161px * var(--scale-factor-width));
     width: calc(266px * var(--scale-factor-width));
     height: calc(211px * var(--scale-factor-height));
     text-align: center;

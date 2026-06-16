@@ -9,7 +9,7 @@
     </section>
     <section :style="backgroundBackStyles">
         <div class="container">
-            <div :id="`card${cardNumber}-back-label0`" :class="`label black position-back-card${cardNumber}`">
+            <div :id="`card${cardNumber}-back-label0`" :class="`label black horizontal-center position-back-card${cardNumber}`">
                 <p :id="`card${cardNumber}-back-text0`">{{ content }}</p>
             </div>
             <div class="label logo-container">
@@ -165,6 +165,13 @@ export default {
     background-size: contain;
 }
 
+.logo-black {
+    width: 100%;
+    height: 100%;
+    background-image: url('@/assets/logo-en-black.png');
+    background-size: contain;
+}
+
 .url {
     font-size: calc(14px * var(--scale-factor));
     color : white;
@@ -299,6 +306,7 @@ export default {
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
 
@@ -312,6 +320,7 @@ export default {
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
 .set-three {
@@ -324,19 +333,9 @@ export default {
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
-.set-four {
-    top: calc(354px * var(--scale-factor-height));
-    left: calc(195px * var(--scale-factor-width));
-    width: calc(54px * var(--scale-factor-width));
-    height: calc(60px * var(--scale-factor-height));
-    padding-top: 1px;
-    background-color: white;
-    border-radius: 3px;
-    z-index: 5;
-    font-size: 14px;
-}
 
 .set p {
     font-size: calc(134px * var(--scale-factor));

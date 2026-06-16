@@ -32,8 +32,8 @@ export default {
                 logo.style.width = `${289 * scaleFactor}px`;
                 logo.style.height = `${78 * scaleFactor}px`;
             });
-            const cardFrontOUtlineElements = el.querySelectorAll('.outline-container');
-            cardFrontOUtlineElements.forEach(logo => {
+            const cardFrontOutlineElements = el.querySelectorAll('.outline-container');
+            cardFrontOutlineElements.forEach(logo => {
                 logo.style.top = `${232 * scaleFactor}px`;
                 logo.style.left = `${105 * scaleFactor}px`;
                 logo.style.width = `${234 * scaleFactor}px`;

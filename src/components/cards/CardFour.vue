@@ -35,8 +35,8 @@ export default {
     /* border: solid red 0.5px; */
     top: calc(189px * var(--scale-factor-height));
     left: calc(125px * var(--scale-factor-width));
-    width: calc(350px * var(--scale-factor-width));
-    height: calc(90px * var(--scale-factor-height));
+    width: calc(340px * var(--scale-factor-width));
+    height: calc(103px * var(--scale-factor-height));
     text-align: center;
 }
 </style>

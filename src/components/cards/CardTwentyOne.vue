@@ -5,7 +5,6 @@
                 <p id="card21-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "3"}}</p>
             </div>
             <div class="horizontal-center vertical-center label back-set-container-three">
-
                 <p class="label font-medium card-number black">21</p>
             </div>
             <div class="label logo-icon-container-three">

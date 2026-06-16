@@ -33,7 +33,7 @@ export default {
 <style>
 .position-back-card14 {
     /* border: solid red 0.5px; */
-    top: calc(221px * var(--scale-factor-height));
+    top: calc(205px * var(--scale-factor-height));
     left: calc(97px * var(--scale-factor-width));
     width: calc(400px * var(--scale-factor-width));
     height: calc(107px * var(--scale-factor-height));

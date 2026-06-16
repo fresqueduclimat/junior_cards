@@ -34,9 +34,9 @@ export default {
 .position-back-card2 {
     /* border: solid red 0.5px; */
     top: calc(188px * var(--scale-factor-height));
-    left: calc(93px * var(--scale-factor-width));
-    width: calc(400px * var(--scale-factor-width));
-    height: calc(90px * var(--scale-factor-height));
+    left: calc(86px * var(--scale-factor-width));
+    width: calc(434px * var(--scale-factor-width));
+    height: calc(100px * var(--scale-factor-height));
     text-align: center;
 }
 </style>
