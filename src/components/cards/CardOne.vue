@@ -6,7 +6,6 @@
         :background-front-image="'C1.png'"
         :background-back-image="'C1-back.png'"
         back-label0-class="card1-back-label1-position">
-    >
         <template v-slot:back-content>
             <div id="card1-back-label1" class="label black set-one">
                 <p id="card1-back-text1" class="font-medium">{{$t('V2C0L0') + ' ' + '1'}}</p>

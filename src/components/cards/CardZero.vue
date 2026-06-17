@@ -7,7 +7,7 @@
             <div id="card0-label0" class="label main-title card0-label0-position">
                 <h1 id="card0-text0">{{ $t('V2C0L4') }}</h1>
             </div>
-            <div id="card0-label1" v-text-align class="label card0-label1-position">
+            <div id="card0-label1" class="label card0-label1-position">
                 <p id="card0-text1">{{$t('V2C0L5')}}</p>
             </div>
         </div>
