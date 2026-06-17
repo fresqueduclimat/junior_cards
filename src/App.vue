@@ -141,7 +141,7 @@ export default {
         }
       }
 
-      console.log(labels);
+      // console.log(labels);
 
       labels.forEach(function (label) {
         const div = document.getElementById(label.container);

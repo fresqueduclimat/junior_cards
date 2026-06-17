@@ -181,10 +181,10 @@ export default {
 
 .position-back-card5 {
     /* border: solid red 0.5px; */
-    top: calc(101px * var(--scale-factor-height));
-    left: calc(165px * var(--scale-factor-width));
-    width: calc(256px * var(--scale-factor-width));
-    height: calc(211px * var(--scale-factor-height));
+    top: calc(107px * var(--scale-factor-height));
+    left: calc(171px * var(--scale-factor-width));
+    width: calc(242px * var(--scale-factor-width));
+    height: calc(205px * var(--scale-factor-height));
     text-align: center;
 }
 

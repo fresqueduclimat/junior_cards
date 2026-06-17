@@ -32,7 +32,7 @@ export default {
 <style>
 .position-back-card21 {
     /* border: solid red 0.5px; */
-    top: calc(213px * var(--scale-factor-height));
+    top: calc(207px * var(--scale-factor-height));
     left: calc(99px * var(--scale-factor-width));
     width: calc(414px * var(--scale-factor-width));
     height: calc(70px * var(--scale-factor-height));

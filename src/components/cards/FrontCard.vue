@@ -73,8 +73,8 @@ export default {
 
 .front-card-label1-position {
     top: calc(75px * var(--scale-factor));
-    left: calc(311px * var(--scale-factor));
-    width: calc(215px * var(--scale-factor));
+    left: calc(231px * var(--scale-factor));
+    width: calc(286px * var(--scale-factor));
     height: calc(40px * var(--scale-factor));
     font-size: calc(34px * var(--scale-factor));
     text-align: right;
@@ -83,7 +83,7 @@ export default {
 
 .front-card-label2-position {
     top: calc(191px * var(--scale-factor));
-    left: calc(401px * var(--scale-factor));
+    left: calc(409px * var(--scale-factor));
     width: calc(337px * var(--scale-factor));
     height: calc(17px * var(--scale-factor));
     font-size: calc(10px * var(--scale-factor));
@@ -198,34 +198,34 @@ hr.label.border-black.bottom-right-horizontal {
 /* 3 */
 .bottom-left-horizontal {
     width : 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 15px);
+    top: calc(calc(408px * var(--scale-factor)) - 15px);
     left: 0px
 }
 /* 4 */
 .top-right-vertical {
     height: 7px;
     top: 0px;
-    left: calc(calc(389px* var(--scale-factor)) - 14px);
+    left: calc(calc(597px* var(--scale-factor)) - 14px);
 }
 .top-right-horizontal {
     width : 7px;
     top: 14px;
-    left: calc(calc(389px* var(--scale-factor)) - 7px);
+    left: calc(calc(597px* var(--scale-factor)) - 7px);
 }
- .bottom-left-vertical {
+.bottom-left-vertical {
     height: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 7px);
+    top: calc(calc(408px * var(--scale-factor)) - 7px);
     left: 15px;
 }
 .bottom-right-vertical {
     height: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 7px);
-    left: calc(calc(389px* var(--scale-factor)) - 14px);
+    top: calc(calc(408px * var(--scale-factor)) - 9px);
+    left: calc(calc(597px* var(--scale-factor)) - 14px);
 }
 .bottom-right-horizontal {
     width: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 14px);
-    left: calc(calc(389px* var(--scale-factor)) - 7px);
+    top: calc(calc(408px * var(--scale-factor)) - 15px);
+    left: calc(calc(597px* var(--scale-factor)) - 7px);
 }
 </style>
 

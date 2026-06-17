@@ -35,8 +35,8 @@ export default {
 .position-back-card12 {
     /* border: solid red 0.5px; */
     top: calc(150px * var(--scale-factor-height));
-    left: calc(120px * var(--scale-factor-width));
-    width: calc(346px * var(--scale-factor-width));
+    left: calc(126px * var(--scale-factor-width));
+    width: calc(335px * var(--scale-factor-width));
     height: calc(141px * var(--scale-factor-height));
     text-align: center;
 }

@@ -34,10 +34,10 @@ export default {
 <style>
 .position-back-card19 {
     /* border: solid red 0.5px; */
-    top: calc(91px * var(--scale-factor-height));
+    top: calc(100px * var(--scale-factor-height));
     left: calc(126px * var(--scale-factor-width));
-    width: calc(348px * var(--scale-factor-width));
-    height: calc(95px * var(--scale-factor-height));
+    width: calc(362px * var(--scale-factor-width));
+    height: calc(85px * var(--scale-factor-height));
     text-align: center;
 }
 </style>

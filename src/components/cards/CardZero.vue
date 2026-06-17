@@ -38,6 +38,7 @@
     height: calc(236px * var(--scale-factor-height));
     text-align: justify;
     font-weight: 400;
+    color : #24255D;
     /* border: red solid 0.5px; */
 }
 

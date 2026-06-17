@@ -44,8 +44,8 @@ export default {
 .position-back-card7 {
     /* border: solid red 0.5px; */
     top: calc(161px * var(--scale-factor-height));
-    left: calc(205px * var(--scale-factor-width));
-    width: calc(177px * var(--scale-factor-width));
+    left: calc(214px * var(--scale-factor-width));
+    width: calc(167px * var(--scale-factor-width));
     height: calc(205px * var(--scale-factor-height));
     text-align: center;
 }

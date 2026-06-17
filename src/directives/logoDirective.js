@@ -460,21 +460,14 @@ export default {
                 logo.style.left = `${161 * scaleFactor}px`;
                 logo.style.fontSize = `${18 * scaleFactor}px`;
             });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${283 * scaleFactor}px`;
-                    logo.style.left = `${124 * scaleFactor}px`;
-                    logo.style.width = `${230 * scaleFactor}px`; 
-                    logo.style.height = `${69 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${337 * scaleFactor}px`;
-                    outline.style.left = `${173 * scaleFactor}px`; 
-                });
-            }
+            //back page
+            const logoContainerBackElements = el.querySelectorAll('.logo-container-back');
+            logoContainerBackElements.forEach(logo => {
+                logo.style.top = `${287 * scaleFactor}px`;
+                logo.style.left = `${55 * scaleFactor}px`;
+                logo.style.width = `${195 * scaleFactor}px`;
+                logo.style.height = `${57 * scaleFactor}px`;
+            });
         }
         // RU-RU
         if (currentLocale === 'ru') { 
