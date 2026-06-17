@@ -36,7 +36,10 @@ const lang2locale = {
   'de-DE': 'de',
   'es-ES' : 'es',
   'nl-NL' : 'nl',
-  'es-LAT' : 'lat'
+  'es-LAT' : 'lat',
+  "uk-UA" : "uk",
+  "pl-PL" : "pl",
+  "te-IN" : "te"
 }
 
 const languagesToFetch = Object.keys(lang2locale);
@@ -56,7 +59,7 @@ Promise.all(fetchPromises)
     });
     // Create the i18n instance only after fetching data
     const i18n = createI18n({
-      locale: "nl", // Replace with the desired default locale
+      locale: "pl", // Replace with the desired default locale
       fallbackLocale: "en",
       messages: messages,
     });

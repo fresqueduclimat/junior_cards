@@ -2,19 +2,19 @@
     <section data-background-size="cover">
         <div class="container">
             <div class="label black front-card-label0-position">
-                <p>{{ $t('V3C0L1') }}</p>
+                <p>{{ $t('V2C0L1') }}</p>
             </div>
             <div class="label black front-card-label1-position">
-                <p>{{ $t('V3C0L2') }}</p>
+                <p>{{ $t('V2C0L2') }}</p>
             </div>
             <div class="label black front-card-label2-position">
-               <p>{{ "Climate Fresk - " + $t('V3C0L1') + " - " + $t('V3C0L2') + " - " + $t('V3C0L4') + " - 16/04/2026"}}</p>
+               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 16/06/2026"}}</p>
             </div>
             <div class="label logo-container-front">
-                <div class="logo"></div>
+                <div class="logo-black"></div>
             </div>
             <div class="label outline-container">
-                <div class="outline">{{ $t('V3C0L5') }}</div>
+                <div class="outline">{{ $t('V2C0L3') }}</div>
             </div>
             <div class="label frame-container">
                 <div class="frame"></div>
@@ -63,27 +63,27 @@ export default {
 
 .front-card-label0-position {
     top: calc(75px * var(--scale-factor));
-    left: calc(55px * var(--scale-factor));
-    width: calc(60px * var(--scale-factor));
+    left: calc(73px * var(--scale-factor));
+    width: calc(230px * var(--scale-factor));
     height: calc(40px * var(--scale-factor));
-    font-size: calc(19px * var(--scale-factor));
+    font-size: calc(34px * var(--scale-factor));
     text-align: left;
     /* border : solid red 0.5px * var(--scale-factor)); */
 }
 
 .front-card-label1-position {
     top: calc(75px * var(--scale-factor));
-    left: calc(125px * var(--scale-factor));
-    width: calc(215px * var(--scale-factor));
+    left: calc(231px * var(--scale-factor));
+    width: calc(286px * var(--scale-factor));
     height: calc(40px * var(--scale-factor));
-    font-size: calc(17px * var(--scale-factor));
+    font-size: calc(34px * var(--scale-factor));
     text-align: right;
     /* border : solid red 0.5px * var(--scale-factor)); */
 }
 
 .front-card-label2-position {
     top: calc(191px * var(--scale-factor));
-    left: calc(200px * var(--scale-factor));
+    left: calc(409px * var(--scale-factor));
     width: calc(337px * var(--scale-factor));
     height: calc(17px * var(--scale-factor));
     font-size: calc(10px * var(--scale-factor));
@@ -92,12 +92,17 @@ export default {
     /* border : solid red 0.5px * var(--scale-factor)); */
 }
 
+.front-card-label2-position p {
+    color: white;
+    /* border : solid red 0.5px * var(--scale-factor)); */
+}
+
 /* default is en logo */
 .logo-container-front {
-    top: calc(155px * var(--scale-factor));
-    left: calc(64px * var(--scale-factor));
-    width: calc(260px * var(--scale-factor));
-    height: calc(100px * var(--scale-factor));
+    top: calc(137.6px * var(--scale-factor));
+    left: calc(92px * var(--scale-factor));
+    width: calc(390px * var(--scale-factor));
+    height: calc(156px * var(--scale-factor));
     /* border : solid red 0.5px * var(--scale-factor)); */
     /* display: flex;
     justify-content: center;
@@ -109,10 +114,11 @@ export default {
 /* default is en logo */
 .outline-container {
     background-color: white;
-    top: calc(252px * var(--scale-factor));
-    left: calc(105px * var(--scale-factor));
-    width: calc(234px * var(--scale-factor));
-    font-size: calc(14px * var(--scale-factor));
+    top: calc(281px * var(--scale-factor));
+    left: calc(205px * var(--scale-factor));
+    width: calc(354px * var(--scale-factor));
+    font-size: calc(20px * var(--scale-factor));
+    text-align: left;
 }
 
 .frame-container {
@@ -122,8 +128,8 @@ export default {
     box-sizing: border-box;
     border-top: calc(31px * var(--scale-factor)) solid #00acb3;
     border-left: calc(31px * var(--scale-factor)) solid #00acb3;
-    border-bottom: calc(31px * var(--scale-factor)) solid #ffc629;
-    border-right: calc(31px * var(--scale-factor)) solid #ffc629;
+    border-bottom: calc(31px * var(--scale-factor)) solid #4754ae;
+    border-right: calc(31px * var(--scale-factor)) solid #4754ae;
 }
 
 section hr.label {
@@ -192,34 +198,34 @@ hr.label.border-black.bottom-right-horizontal {
 /* 3 */
 .bottom-left-horizontal {
     width : 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 15px);
+    top: calc(calc(408px * var(--scale-factor)) - 15px);
     left: 0px
 }
 /* 4 */
 .top-right-vertical {
     height: 7px;
     top: 0px;
-    left: calc(calc(389px* var(--scale-factor)) - 14px);
+    left: calc(calc(597px* var(--scale-factor)) - 14px);
 }
 .top-right-horizontal {
     width : 7px;
     top: 14px;
-    left: calc(calc(389px* var(--scale-factor)) - 7px);
+    left: calc(calc(597px* var(--scale-factor)) - 7px);
 }
- .bottom-left-vertical {
+.bottom-left-vertical {
     height: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 7px);
+    top: calc(calc(408px * var(--scale-factor)) - 7px);
     left: 15px;
 }
 .bottom-right-vertical {
     height: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 7px);
-    left: calc(calc(389px* var(--scale-factor)) - 14px);
+    top: calc(calc(408px * var(--scale-factor)) - 9px);
+    left: calc(calc(597px* var(--scale-factor)) - 14px);
 }
 .bottom-right-horizontal {
     width: 7px;
-    top: calc(calc(389px * var(--scale-factor)) - 14px);
-    left: calc(calc(389px* var(--scale-factor)) - 7px);
+    top: calc(calc(408px * var(--scale-factor)) - 15px);
+    left: calc(calc(597px* var(--scale-factor)) - 7px);
 }
 </style>
 

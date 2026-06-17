@@ -1,12 +1,12 @@
 <template>
-    <CardBase :title="$t('V3C8L0')" :content="$t('V3C8L1')" :card-number="8" :card-number-front="12" :background-front-image="`C8.${imageType}`">
+    <CardBase :title="$t('V2C8L0')" :content="$t('V2C8L1')" :card-number="8" :card-number-front="12" :background-front-image="'C8.png'" :background-back-image="'C8-back.png'">
         <template v-slot:back-content>
             <div id="card8-back-label1" class="label set-two">
-                <p id="card8-back-text1" class="font-medium">{{ $t('V3C0L0') + ' ' + "2"}}</p>
+                <p id="card8-back-text1" class="font-medium">{{ $t('V2C0L0') + ' ' + "2"}}</p>
             </div>
             <div class="horizontal-center vertical-center label back-set-container-two">
 
-                <p class="label font-medium card-number black">12</p>
+                <p class="label font-medium card-number black">8</p>
             </div>
             <div class="label logo-icon-container-two">
                 <div class="logo-icon"></div>
@@ -30,3 +30,13 @@ export default {
     },
 };
 </script>
+<style>
+.position-back-card8 {
+    /* border: solid red 0.5px; */
+    top: calc(141px * var(--scale-factor-height));
+    left: calc(167px * var(--scale-factor-width));
+    width: calc(214px * var(--scale-factor-width));
+    height: calc(135px * var(--scale-factor-height));
+    text-align: center;
+}
+</style>

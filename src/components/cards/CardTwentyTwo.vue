@@ -1,32 +1,27 @@
 <template>
-    <CardBase :title="$t('V3C22L0')" :content="$t('V3C22L1')" :card-number="22" :card-number-front="23" :background-front-image="`C22.${imageType}`">
-        <template v-slot:back-content>
-            <div id="card22-back-label1" class="label set-four">
-                <p id="card22-back-text1" class="font-medium">{{ $t('V3C0L0') + ' ' + "4"}}</p>
+    <section data-background-size="cover">
+        <div class="container container-background">
+            <div id="card22-label0" class="label card22-label0-position">
+                <h1 id="card22-text0">{{ $t('V2C999L0') }}</h1>
             </div>
-            <div class="horizontal-center vertical-center label back-set-container-four">
-
-                <p class="label font-medium card-number black">23</p>
-            </div>
-            <div class="label logo-icon-container-four">
-                <div class="logo-icon"></div>
-            </div>
-        </template>
-    </CardBase>
+        </div>
+    </section>
 </template>
+<style>
 
-<script>
-import CardBase from "@/components/base/CardBase.vue";
+.card22-label0-position {
+    /* border: solid red 0.5px; */
+    top: calc(38px * var(--scale-factor-height));
+    left: calc(220px * var(--scale-factor-width));
+    width: calc(157px * var(--scale-factor-width));
+    height: calc(32px * var(--scale-factor-height));
 
-export default {
-    name: "CardOne",
-    components: {
-        CardBase,
-    },
-    data() {
-        return {
-            imageType: process.env.VUE_APP_IMAGE_TYPE || 'png',
-        };
-    },
-};
-</script>
+    text-align: center;
+}
+
+.container-background {
+    background-image: url(@/assets/png/C22.png);
+
+}
+
+</style>

@@ -7,12 +7,9 @@
             <slot></slot>
         </div>
     </section>
-    <section>
+    <section :style="backgroundBackStyles">
         <div class="container">
-            <div :id="`card${cardNumber}-titleback-label0`" class="label black title">
-                <h1 :id="`card${cardNumber}-titleback-text0`">{{ title }}</h1>
-            </div>
-            <div :id="`card${cardNumber}-back-label0`" class="label black content">
+            <div :id="`card${cardNumber}-back-label0`" :class="`label black horizontal-center position-back-card${cardNumber}`">
                 <p :id="`card${cardNumber}-back-text0`">{{ content }}</p>
             </div>
             <div class="label logo-container">
@@ -36,11 +33,11 @@ export default {
             type: String,
             required: true,
         },
-        cardNumber: {
-            type: Number,
-            required: true,
+        backgroundBackImage: {
+            type: String,
+            default: '',
         },
-        cardNumberFront: {
+        cardNumber: {
             type: Number,
             required: true,
         },
@@ -64,29 +61,32 @@ export default {
             return require(`@/assets/${this.imageType}/${this.backgroundFrontImage}`);
         },
         backgroundStyles() {
-            if (this.mini) { 
-                return {
-                    backgroundImage: `url(${this.backgroundFrontImageUrl})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'top left',
-                    position: 'absolute',
-                    top: '8px',
-                    left: '8px',
-                    width: '411px', // Pour occuper toute la largeur de la section parente
-                    height: '279px', // Pour occuper toute la hauteur de la section parente
-                };
-            } else {
-                return {
-                    backgroundImage: `url(${this.backgroundFrontImageUrl})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'top left',
-                    position: 'absolute',
-                    top: '0px',
-                    left: '0px',
-                    width: '100%',
-                    height: '100%',
-                };
-            } 
+            return {
+                backgroundImage: `url(${this.backgroundFrontImageUrl})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'top left',
+                position: 'absolute',
+                top: '0px',
+                left: '0px',
+                width: '100%',
+                height: '100%',
+            };
+        },
+        backgroundBackImageUrl() {
+            const image = this.backgroundBackImage || this.backgroundFrontImage;
+            return require(`@/assets/${this.imageType}/${image}`);
+        },
+        backgroundBackStyles() {
+            return {
+                backgroundImage: `url(${this.backgroundBackImageUrl})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'top left',
+                position: 'absolute',
+                top: '0px',
+                left: '0px',
+                width: '100%',
+                height: '100%',
+            };
         },
     },
 };
@@ -99,7 +99,7 @@ export default {
     height: 100%;
     display: flex;
     flex-direction: column;
-    font-weight: 500;
+    font-weight: 800;
 }
 
 .background {
@@ -112,11 +112,11 @@ export default {
 
 .title {
     /* border: solid red 0.5px; */
-    top: calc(40px * var(--scale-factor-height));
+    top: calc(340px * var(--scale-factor-height));
     left: calc(35.5px * var(--scale-factor-width));
-    width: calc(318px * var(--scale-factor-width));
-    height: calc(60px * var(--scale-factor-height));
-    text-align: left;
+    width: calc(513px * var(--scale-factor-width));
+    height: calc(44px * var(--scale-factor-height));
+    text-align: center;
 
 }
 
@@ -152,10 +152,10 @@ export default {
 
 /* default is en logo */
 .logo-container {
-    top: calc(327px * var(--scale-factor-height));
-    left: calc(281px * var(--scale-factor-width));
-    width: calc(80px * var(--scale-factor-width));
-    height: calc(31px * var(--scale-factor-height));
+    top: calc(332px * var(--scale-factor-height));
+    left: calc(466px * var(--scale-factor-width));
+    width: calc(105px * var(--scale-factor-width));
+    height: calc(38px * var(--scale-factor-height));
 }
 
 .logo {
@@ -165,14 +165,22 @@ export default {
     background-size: contain;
 }
 
+.logo-black {
+    width: 100%;
+    height: 100%;
+    background-image: url('@/assets/logo-en-black.png');
+    background-size: contain;
+}
+
 .url {
-    font-size: calc(11px * var(--scale-factor));
+    font-size: calc(14px * var(--scale-factor));
+    color : white;
 }
 
 .back-set-container-one {
     /* border: solid red; */
-    top: calc(332px * var(--scale-factor-height));
-    left: calc(33px * var(--scale-factor-width));
+    top: calc(334px * var(--scale-factor-height));
+    left: calc(56px * var(--scale-factor-width));
     width: calc(24px * var(--scale-factor-width));
     height: calc(22px * var(--scale-factor-height));
 }
@@ -188,7 +196,7 @@ export default {
 .back-set-container-three {
     /* border: solid red; */
     top: calc(332px * var(--scale-factor-height));
-    left: calc(150px * var(--scale-factor-width));
+    left: calc(205px * var(--scale-factor-width));
     width: calc(24px * var(--scale-factor-width));
     height: calc(22px * var(--scale-factor-height));
 }
@@ -244,8 +252,8 @@ export default {
 } */
 
 .logo-icon-container-one {
-    top: calc(326px * var(--scale-factor));
-    left: calc(21px * var(--scale-factor));
+    top: calc(330px * var(--scale-factor));
+    left: calc(42px * var(--scale-factor));
     width: calc(54px * var(--scale-factor));
     height: calc(54px * var(--scale-factor));
     /* border : solid red 0.5px * var(--scale-factor)); */
@@ -261,7 +269,7 @@ export default {
 
 .logo-icon-container-three {
     top: calc(326px * var(--scale-factor));
-    left: calc(137px * var(--scale-factor));
+    left: calc(192px * var(--scale-factor));
     width: calc(54px * var(--scale-factor));
     height: calc(54px * var(--scale-factor));
     /* border : solid red 0.5px * var(--scale-factor)); */
@@ -289,15 +297,16 @@ export default {
 
 
 .set-one {
-    top: calc(354px * var(--scale-factor-height));
-    left: calc(21px * var(--scale-factor-width));
-    width: calc(54px * var(--scale-factor-width));
-    height: calc(50px * var(--scale-factor-height));
+    top: calc(358px * var(--scale-factor-height));
+    left: calc(42px * var(--scale-factor-width));
+    width: calc(56px * var(--scale-factor-width));
+    height: calc(60px * var(--scale-factor-height));
     padding-top: 1px;
-    background-color: #ffc629;
+    background-color: white;
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
 
@@ -305,37 +314,28 @@ export default {
     top: calc(354px * var(--scale-factor-height));
     left: calc(79px * var(--scale-factor-width));
     width: calc(54px * var(--scale-factor-width));
-    height: calc(50px * var(--scale-factor-height));
+    height: calc(60px * var(--scale-factor-height));
     padding-top: 1px;
-    background-color: #ffc629;
+    background-color: white;
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
 .set-three {
     top: calc(354px * var(--scale-factor-height));
-    left: calc(137px * var(--scale-factor-width));
+    left: calc(192px * var(--scale-factor-width));
     width: calc(54px * var(--scale-factor-width));
-    height: calc(50px * var(--scale-factor-height));
+    height: calc(60px * var(--scale-factor-height));
     padding-top: 1px;
-    background-color: #ffc629;
+    background-color: white;
     border-radius: 3px;
     z-index: 5;
     font-size: 14px;
+    color: #24255D;
 }
 
-.set-four {
-    top: calc(354px * var(--scale-factor-height));
-    left: calc(195px * var(--scale-factor-width));
-    width: calc(54px * var(--scale-factor-width));
-    height: calc(50px * var(--scale-factor-height));
-    padding-top: 1px;
-    background-color: #ffc629;
-    border-radius: 3px;
-    z-index: 5;
-    font-size: 14px;
-}
 
 .set p {
     font-size: calc(134px * var(--scale-factor));
