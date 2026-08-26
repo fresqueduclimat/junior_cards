@@ -319,6 +319,10 @@ export default {
             logoElements.forEach(logo => {
                 logo.style.backgroundImage = `url(${require('@/assets/logo-pl.png')})`;
             });
+            const logoWhiteElements = el.querySelectorAll('.logo');
+            logoWhiteElements.forEach(logo => {
+                logo.style.backgroundImage = `url(${require('@/assets/logo-pl-white.png')})`;
+            });
             //front page
             const logoContainerElements = el.querySelectorAll('.logo-container-front');
             logoContainerElements.forEach(logo => {
@@ -327,27 +331,20 @@ export default {
                 logo.style.width = `${470 * scaleFactor}px`;
                 logo.style.height = `${141 * scaleFactor}px`;
             });
+            //all page
+            const logoContainerAllElements = el.querySelectorAll('.logo-container');
+            logoContainerAllElements.forEach(logo => {
+                logo.style.top = `${337 * scaleFactor}px`;
+                logo.style.left = `${454 * scaleFactor}px`;
+                logo.style.width = `${118 * scaleFactor}px`;
+                logo.style.height = `${34 * scaleFactor}px`;
+            });
             const outlineContainerElements = el.querySelectorAll('.outline-container');
             outlineContainerElements.forEach(logo => {
                 logo.style.top = `${252 * scaleFactor}px`;
                 logo.style.left = `${161 * scaleFactor}px`;
                 logo.style.fontSize = `${18 * scaleFactor}px`;
             });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${283 * scaleFactor}px`;
-                    logo.style.left = `${124 * scaleFactor}px`;
-                    logo.style.width = `${230 * scaleFactor}px`; 
-                    logo.style.height = `${69 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${337 * scaleFactor}px`;
-                    outline.style.left = `${173 * scaleFactor}px`; 
-                });
-            }
         }
         // SV-SE
         if (currentLocale === 'sv') { 
@@ -824,7 +821,7 @@ export default {
         }
 
         if (currentLocale === 'zh') { 
-            const logoElements = el.querySelectorAll('.local-logo');
+            const logoElements = el.querySelectorAll('.logo-black');
             logoElements.forEach(logo => {
                 logo.style.backgroundImage = `url(${require('@/assets/logo-zh.png')})`;
             });
@@ -842,21 +839,14 @@ export default {
                 logo.style.left = `${171 * scaleFactor}px`;
                 logo.style.fontSize = `${18 * scaleFactor}px`;
             });
-            if (print === 'false') { //if print is true, the position is defined in the logoDirective
-            //last page
-            const logoBigContainerElements = el.querySelectorAll('.logo-container-big');
-                logoBigContainerElements.forEach(logo => {
-                    logo.style.top = `${283 * scaleFactor}px`;
-                    logo.style.left = `${130 * scaleFactor}px`;
-                    logo.style.width = `${217 * scaleFactor}px`; 
-                    logo.style.height = `${55 * scaleFactor}px`; 
-                });
-                const outlineBackContainerElements = el.querySelectorAll('.outline-container-back');
-                outlineBackContainerElements.forEach(outline => {
-                    outline.style.top = `${339 * scaleFactor}px`;
-                    outline.style.left = `${173 * scaleFactor}px`; 
-                });
-            }
+            //back page
+            const logoContainerBackElements = el.querySelectorAll('.logo-container-back');
+            logoContainerBackElements.forEach(logo => {
+                logo.style.top = `${287 * scaleFactor}px`;
+                logo.style.left = `${71 * scaleFactor}px`;
+                logo.style.width = `${189 * scaleFactor}px`;
+                logo.style.height = `${51 * scaleFactor}px`;
+            });
         }
 
         if (currentLocale === 'et') { 

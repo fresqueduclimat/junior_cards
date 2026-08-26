@@ -24,6 +24,50 @@ export default {
         regex = /5 °C/g;
         replacement = '<nobr>5 °C</nobr>';
         el.innerHTML = el.innerHTML.replace(regex, replacement);
+        
+        regex = /1m x 2m/g;
+        replacement = '<nobr>1m x 2m</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /i wciąż rośnie/g;
+        replacement = '<nobr>i wciąż rośnie</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /co powoduje/g;
+        replacement = '<nobr>co powoduje</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /i oceanach/g;
+        replacement = '<nobr>i oceanach</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /z atmosfery/g;
+        replacement = '<nobr>z atmosfery</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /w fabrykach/g;
+        replacement = '<nobr>w fabrykach</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /podnosi się/g;
+        replacement = '<nobr>podnosi się</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /To oznacza/g;
+        replacement = '<nobr>To oznacza</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /odczuwają skutki/g;
+        replacement = '<nobr>odczuwają skutki</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /a niektóre/g;
+        replacement = '<nobr>a niektóre</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
+
+        regex = /w oceanach/g;
+        replacement = '<nobr>w oceanach</nobr>';
+        el.innerHTML = el.innerHTML.replace(regex, replacement);
 
 
 

@@ -39,7 +39,8 @@ const lang2locale = {
   'es-LAT' : 'lat',
   "uk-UA" : "uk",
   "pl-PL" : "pl",
-  "te-IN" : "te"
+  "te-IN" : "te",
+  "zh-CN" : "zh"
 }
 
 const languagesToFetch = Object.keys(lang2locale);

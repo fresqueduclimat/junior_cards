@@ -17,7 +17,7 @@
                 <div class="cc"></div>
             </div>
             <div class="label black front-card-label2-position">
-                <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L8') + " - 16/06/2026"}}</p>
+                <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L8') + " - 04/08/2026"}}</p>
             </div>
 
             <div class="label frame-container">
