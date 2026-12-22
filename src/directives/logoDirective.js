@@ -106,7 +106,7 @@ export default {
             });
             const cardFrontOUtlineElements = el.querySelectorAll('.outline-container');
             cardFrontOUtlineElements.forEach(logo => {
-                logo.style.top = `${234 * scaleFactor}px`;
+                logo.style.top = `${277 * scaleFactor}px`;
             });
             // const cardAllElements = el.querySelectorAll('.logo-container');
             // cardAllElements.forEach(logo => {

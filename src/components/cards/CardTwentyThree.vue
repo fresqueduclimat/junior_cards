@@ -23,10 +23,10 @@
                 <p id="card23-text6">{{ $t('V2C999L7') }}</p>
             </div>
             <div id="card23-label7" class="label horizontal-center card23-label7-position">
-                <h1 id="card23-text7">{{ $t('V2C999L8') }}</h1>
+                <p id="card23-text7">{{ $t('V2C999L8') }}</p>
             </div>
             <div class="label black front-card-label2-position">
-               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 04/08/2026"}}</p>
+               <p>{{ "Climate Fresk - " + $t('V2C0L1') + " - " + $t('V2C0L2') + " - " + $t('V2C0L4') + " - 22/12/2026"}}</p>
             </div>
             <div class="label qr-code-key-container">
                 <div class="qr-code-key"></div>
@@ -195,9 +195,9 @@
 
 .card23-label7-position {
     top: calc(263px * var(--scale-factor-height));
-    left: calc(298px * var(--scale-factor-width));
-    width: calc(124px * var(--scale-factor-width));
-    height: calc(71px * var(--scale-factor-height));
+    left: calc(289px * var(--scale-factor-width));
+    width: calc(137px * var(--scale-factor-width));
+    height: calc(59px * var(--scale-factor-height));
     line-height: 12px;
     text-align: center;
     /* border: red solid; */
